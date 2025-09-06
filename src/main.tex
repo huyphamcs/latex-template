@@ -1,0 +1,91 @@
+\documentclass[12pt,a4paper]{article}
+
+% Essential packages
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{geometry}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{url}
+\usepackage{hyperref}
+\usepackage{cite}
+\usepackage{fancyhdr}
+\usepackage{setspace}
+
+% Page setup
+\geometry{
+    left=2.5cm,
+    right=2.5cm,
+    top=2.5cm,
+    bottom=2.5cm
+}
+
+% Header and footer
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{\thepage}
+\lhead{\leftmark}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% Line spacing
+\onehalfspacing
+
+% Title information
+\title{Your Document Title}
+\author{Your Name}
+\date{\today}
+
+% Document begins
+\begin{document}
+
+% Title page
+\maketitle
+\thispagestyle{empty}
+
+% Abstract
+\begin{abstract}
+This is the abstract of your document. Provide a brief summary of your work, main findings, and conclusions here.
+\end{abstract}
+
+\newpage
+
+% Table of contents
+\tableofcontents
+\newpage
+
+% Main content
+\section{Introduction}
+
+This is the introduction section. Describe the background, motivation, and objectives of your work.
+
+\section{Literature Review}
+
+Review relevant literature and previous work in your field.
+
+\section{Methodology}
+
+Describe your research methods, experimental setup, or theoretical approach.
+
+\section{Results}
+
+Present your findings, data, and analysis.
+
+\subsection{Subsection Example}
+
+You can create subsections to organize your content better.
+
+\section{Discussion}
+
+Interpret your results and discuss their implications.
+
+\section{Conclusion}
+
+Summarize your work and key findings.
+
+% Bibliography
+\bibliographystyle{plain}
+\bibliography{../assets/bibliography/references}
+
+\end{document} 
